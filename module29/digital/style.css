@@ -1,13 +1,35 @@
-h1,h2{
-    align-items: center;
-}
+
 
 html{
     background-color: darkblue;
 }
 
 img{
-    height:200px;
-    width:300px;
+    height:350px;
+    width:350px;
+    margin-left:600px;
  
 }
+
+h1,h2,select{
+    display:flex;
+    justify-content:center;
+}
+
+select{
+    margin-left:700px;
+}
+
+h1{
+    color:white;
+    font-size: 60px;
+}
+
+h2{
+   color:white;
+   
+}
+
+
+
+
