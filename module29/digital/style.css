@@ -17,7 +17,8 @@ h1,h2,select{
 }
 
 select{
-    margin-left:700px;
+    margin-left:750px;
+    padding:10px;
 }
 
 h1{
@@ -27,7 +28,16 @@ h1{
 
 h2{
    color:white;
-   
+   font-size: 30px;
+}
+
+button{
+    padding:10px;
+    margin-left:770px;
+    margin-top:40px;
+    font-size:20px;
+    padding-left:15px;
+    padding-right:15px;
 }
 
 
