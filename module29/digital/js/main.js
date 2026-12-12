@@ -1,7 +1,7 @@
-var ora = document.getElementById("ora_id");
 
-var button = document.getElementById("btn_id");
+let button = document.getElementById("btn_id");
+let clock = document.getElementById("clock_img");
 
-button.onclick = function(){
-   
-}
+button.addEventListener("click", function() {
+    clock.src = "goodmorning.png";
+});
